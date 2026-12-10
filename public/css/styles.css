@@ -514,8 +514,7 @@ img {
 /* Pricing */
 
 .pricing-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  display: flex;
   gap: 24px;
   align-items: stretch;
 }
