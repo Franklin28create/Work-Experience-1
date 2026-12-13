@@ -779,8 +779,7 @@ img {
   }
 
   .card-grid {
-   display: flex;
-   flex-direction: column;
+   grid-template-columns: 1fr
   }
 
   .contact-layout {
